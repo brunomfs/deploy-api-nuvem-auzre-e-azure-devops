@@ -27,3 +27,6 @@ steps:
 
 - script: dotnet build $(solution) --configuration $(buildConfiguration)
   displayName: 'Build solution'
+
+- script: dotnet build test $(solution) --configuration $(buildConfiguration) --no-build --collect:"Xplat Code Coverage"
+  displayName: 'Test solution'
