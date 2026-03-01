@@ -30,3 +30,10 @@ steps:
 
 - script: dotnet build test $(solution) --configuration $(buildConfiguration) --no-build --collect:"Xplat Code Coverage"
   displayName: 'Test solution'
+
+- task: Docker@2
+  inputs:
+    containerRegistry: 'acrapidemobmendes'
+    repository: 'api-dio-test'
+    command: 'buildAndPush'
+    Dockerfile: '.APITempoDIO/Dockerfile'
