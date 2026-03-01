@@ -36,4 +36,4 @@ steps:
     containerRegistry: 'acrapidemobmendes'
     repository: 'api-dio-test'
     command: 'buildAndPush'
-    Dockerfile: '.APITempoDIO/Dockerfile'
+    Dockerfile: './APITempoDIO/APITempoDIO/Dockerfile'
